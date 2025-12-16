@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hesap Makinesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hesap-makinesi">
+        <input type="text" id="ekran" readonly>
+
+        <div class="tuslar">
+            <button onclick="ekraniTemizle()" class="ozel-tus">C</button>
+            <button onclick="ekranaYaz('/')" class="islem-tusu">/</button>
+            <button onclick="ekranaYaz('*')" class="islem-tusu">x</button>
+            <button onclick="sil()" class="islem-tusu">←</button>
+
+            <button onclick="ekranaYaz('7')">7</button>
+            <button onclick="ekranaYaz('8')">8</button>
+            <button onclick="ekranaYaz('9')">9</button>
+            <button onclick="ekranaYaz('-')" class="islem-tusu">-</button>
+
+            <button onclick="ekranaYaz('4')">4</button>
+            <button onclick="ekranaYaz('5')">5</button>
+            <button onclick="ekranaYaz('6')">6</button>
+            <button onclick="ekranaYaz('+')" class="islem-tusu">+</button>
+
+            <button onclick="ekranaYaz('1')">1</button>
+            <button onclick="ekranaYaz('2')">2</button>
+            <button onclick="ekranaYaz('3')">3</button>
+            <button onclick="hesapla()" class="esittir-tusu">=</button>
+
+            <button onclick="ekranaYaz('0')" class="sifir-tusu">0</button>
+            <button onclick="ekranaYaz('.')">.</button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>    
+</body>
+</html>
